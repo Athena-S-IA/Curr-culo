@@ -1,0 +1,329 @@
+<!DOCTYPE html><html lang="pt-BR" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jamille Casagrande — Currículo Tech Mobile</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'tech-surface': '#0B1117',
+            'tech-surface-low': '#111922',
+            'tech-surface-card': '#16202B',
+            'tech-surface-elevated': '#1C2836',
+            'tech-border': '#253547',
+            'tech-primary': '#22D3EE',
+            'tech-on-primary': '#04262E',
+            'tech-primary-soft': '#103542',
+            'tech-secondary': '#F59E0B',
+            'tech-secondary-soft': '#332309',
+            'tech-success': '#10B981',
+            'tech-success-soft': '#0B2E24',
+            'tech-text': '#F1F5F9',
+            'tech-text-muted': '#94A3B8',
+          },
+          fontFamily: {
+            'headline': ['"Space Grotesk"', 'sans-serif'],
+            'body': ['"Inter"', 'sans-serif'],
+            'mono': ['"JetBrains Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'title-md': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+            'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+            'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+          },
+          borderRadius: {
+            'md': '12px',
+            'lg': '16px',
+            'full': '9999px',
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    summary::-webkit-details-marker { display: none; }
+    .tech-grid-bg {
+      background-image: radial-gradient(rgba(34, 211, 238, 0.14) 1px, transparent 1px);
+      background-size: 16px 16px;
+    }
+  </style>
+</head>
+<body class="bg-tech-surface text-tech-text font-body antialiased selection:bg-tech-primary selection:text-tech-on-primary">
+
+  <!-- Toast de feedback -->
+  <div id="tech-toast" role="status" aria-live="polite" class="fixed bottom-20 left-4 right-4 z-50 pointer-events-none opacity-0 translate-y-2 transition-transform,opacity duration-200 flex justify-center">
+    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-tech-surface-elevated border border-tech-primary text-tech-text shadow-lg">
+      <span class="material-symbols-outlined text-[18px] text-tech-primary" aria-hidden="true">check_circle</span>
+      <span id="tech-toast-text" class="font-mono text-mono-sm">Copiado</span>
+    </div>
+  </div>
+
+  <!-- Header glassmorphic -->
+  <header class="sticky top-0 z-30 bg-tech-surface/85 backdrop-blur-md border-b border-tech-border px-4 py-3 flex items-center justify-between gap-3">
+    <div class="flex items-center gap-2.5">
+      <span class="inline-flex items-center justify-center w-8 h-8 rounded-md bg-tech-primary-soft border border-tech-primary text-tech-primary font-headline text-label-md">JC</span>
+      <div class="flex flex-col">
+        <span class="font-headline text-title-md text-tech-text">Jamille Casagrande</span>
+        <span class="font-mono text-mono-sm text-tech-primary">OPS // TECH &amp; LOGÍSTICA</span>
+      </div>
+    </div>
+    <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-tech-success-soft border border-tech-success text-tech-success font-mono text-mono-sm">
+      <span class="material-symbols-outlined text-[14px]" aria-hidden="true">bolt</span>
+      <span>2026</span>
+    </span>
+  </header>
+
+  <main class="min-h-[884px] px-4 py-5 pb-24 flex flex-col gap-5" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Hero Card com grade técnica sutil -->
+    <section class="relative overflow-hidden rounded-lg bg-tech-surface-card border border-tech-border p-5 flex flex-col gap-4 tech-grid-bg">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tech-primary-soft border border-tech-primary text-tech-primary font-mono text-mono-sm">
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">verified</span>
+          <span>Disponível para mudança</span>
+        </span>
+        <span class="font-mono text-mono-sm text-tech-text-muted">Vitória / ES</span>
+      </div>
+
+      <div class="flex flex-col gap-1.5">
+        <h1 class="font-headline text-display-mobile text-tech-text text-balance">
+          Jamille Casagrande Voelzke
+        </h1>
+        <p class="font-body text-title-md text-tech-secondary">
+          Gerente / Coordenadora de Operações Logísticas, Produção &amp; Dados
+        </p>
+      </div>
+
+      <div class="grid grid-cols-2 gap-2 pt-3 border-t border-tech-border font-mono text-mono-sm text-tech-text-muted">
+        <div class="flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-[16px] text-tech-primary" aria-hidden="true">school</span>
+          <span>Eng. Produção (IFES)</span>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-[16px] text-tech-secondary" aria-hidden="true">translate</span>
+          <span>Inglês Intermediário</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Telemetria de Carreira (KPIs 2x2) -->
+    <section class="grid grid-cols-2 gap-3 items-stretch" aria-label="Indicadores de carreira">
+      <article class="h-full rounded-lg bg-tech-surface-low border border-tech-border p-4 flex flex-col gap-1.5 hover:border-tech-primary transition-colors duration-150">
+        <div class="flex items-center justify-between">
+          <span class="material-symbols-outlined text-tech-primary text-[20px]" aria-hidden="true">directions_railway</span>
+          <span class="font-mono text-mono-sm text-tech-primary">EXP</span>
+        </div>
+        <span class="font-headline text-headline-sm text-tech-text tabular-nums">~10 anos</span>
+        <span class="font-body text-body-md text-tech-text-muted">Operações multimodais</span>
+      </article>
+
+      <article class="h-full rounded-lg bg-tech-surface-low border border-tech-border p-4 flex flex-col gap-1.5 hover:border-tech-secondary transition-colors duration-150">
+        <div class="flex items-center justify-between">
+          <span class="material-symbols-outlined text-tech-secondary text-[20px]" aria-hidden="true">hub</span>
+          <span class="font-mono text-mono-sm text-tech-secondary">VLI</span>
+        </div>
+        <span class="font-headline text-headline-sm text-tech-text tabular-nums">4 sites</span>
+        <span class="font-body text-body-md text-tech-text-muted">Terminais &amp; portos</span>
+      </article>
+
+      <article class="h-full rounded-lg bg-tech-surface-low border border-tech-border p-4 flex flex-col gap-1.5 hover:border-tech-primary transition-colors duration-150">
+        <div class="flex items-center justify-between">
+          <span class="material-symbols-outlined text-tech-primary text-[20px]" aria-hidden="true">precision_manufacturing</span>
+          <span class="font-mono text-mono-sm text-tech-primary">LEAN</span>
+        </div>
+        <span class="font-headline text-headline-sm text-tech-text">Green Belt</span>
+        <span class="font-body text-body-md text-tech-text-muted">Six Sigma &amp; CEP</span>
+      </article>
+
+      <article class="h-full rounded-lg bg-tech-surface-low border border-tech-border p-4 flex flex-col gap-1.5 hover:border-tech-secondary transition-colors duration-150">
+        <div class="flex items-center justify-between">
+          <span class="material-symbols-outlined text-tech-secondary text-[20px]" aria-hidden="true">insights</span>
+          <span class="font-mono text-mono-sm text-tech-secondary">BI</span>
+        </div>
+        <span class="font-headline text-headline-sm text-tech-text">Power BI</span>
+        <span class="font-body text-body-md text-tech-text-muted">VBA, Excel &amp; SAP</span>
+      </article>
+    </section>
+
+    <!-- Trajetória VLI Interativa -->
+    <section class="flex flex-col gap-3">
+      <div class="flex items-center justify-between">
+        <span class="font-mono text-mono-sm text-tech-primary">01 // TRAJETÓRIA VLI</span>
+        <span class="font-mono text-mono-sm text-tech-text-muted">MAR/2020 – ATUAL</span>
+      </div>
+
+      <details open class="group rounded-lg bg-tech-surface-card border border-tech-border p-4 open:border-tech-primary transition-colors duration-150">
+        <summary class="flex items-start justify-between gap-2 cursor-pointer list-none">
+          <div class="flex flex-col gap-1">
+            <span class="font-mono text-mono-sm text-tech-primary tabular-nums">SET 2022 – ATUAL</span>
+            <h2 class="font-headline text-title-md text-tech-text">Analista de Operações Sênior</h2>
+          </div>
+          <span class="material-symbols-outlined text-tech-primary group-open:rotate-180 transition-transform duration-150 shrink-0" aria-hidden="true">expand_more</span>
+        </summary>
+        <div class="pt-3 mt-3 border-t border-tech-border flex flex-col gap-2 font-body text-body-md text-tech-text-muted">
+          <p>• Gestão de KPIs de descarga de navios no Terminal de Praia Mole e equipe de limpeza de vagões.</p>
+          <p>• Estruturação de processos do zero, relatórios gerenciais e liderança de turno na Torre de Controle de Ferrovias.</p>
+        </div>
+      </details>
+
+      <details class="group rounded-lg bg-tech-surface-card border border-tech-border p-4 open:border-tech-primary transition-colors duration-150">
+        <summary class="flex items-start justify-between gap-2 cursor-pointer list-none">
+          <div class="flex flex-col gap-1">
+            <span class="font-mono text-mono-sm text-tech-secondary tabular-nums">JAN 2021 – AGO 2022</span>
+            <h2 class="font-headline text-title-md text-tech-text">Analista de Engenharia Sênior</h2>
+          </div>
+          <span class="material-symbols-outlined text-tech-text-muted group-open:rotate-180 transition-transform duration-150 shrink-0" aria-hidden="true">expand_more</span>
+        </summary>
+        <div class="pt-3 mt-3 border-t border-tech-border flex flex-col gap-2 font-body text-body-md text-tech-text-muted">
+          <p>• Gestão de Contratos de Investimento Corrente em 4 sites VLI (Vitória, Araguari, Pirapora, Santa Luzia) e paradas operacionais.</p>
+        </div>
+      </details>
+
+      <details class="group rounded-lg bg-tech-surface-card border border-tech-border p-4 open:border-tech-primary transition-colors duration-150">
+        <summary class="flex items-start justify-between gap-2 cursor-pointer list-none">
+          <div class="flex flex-col gap-1">
+            <span class="font-mono text-mono-sm text-tech-secondary tabular-nums">MAR 2020 – DEZ 2020</span>
+            <h2 class="font-headline text-title-md text-tech-text">Analista de Qualidade Pleno</h2>
+          </div>
+          <span class="material-symbols-outlined text-tech-text-muted group-open:rotate-180 transition-transform duration-150 shrink-0" aria-hidden="true">expand_more</span>
+        </summary>
+        <div class="pt-3 mt-3 border-t border-tech-border flex flex-col gap-2 font-body text-body-md text-tech-text-muted">
+          <p>• Implantação do zero da qualidade operacional no Projeto Vale x VLI (grãos e fertilizantes).</p>
+        </div>
+      </details>
+    </section>
+
+    <!-- Stack & Competências com Filtro Interativo e Barras -->
+    <section class="flex flex-col gap-3">
+      <span class="font-mono text-mono-sm text-tech-primary">02 // STACK TÉCNICO &amp; LIDERANÇA</span>
+
+      <div class="flex flex-wrap gap-2" role="group" aria-label="Filtrar competências">
+        <button type="button" onclick="filterTechSkills(&#39;all&#39;, this)" aria-pressed="true" class="tech-chip px-3 py-1.5 rounded-full bg-tech-primary text-tech-on-primary font-mono text-mono-sm transition-colors duration-150">Todos</button>
+        <button type="button" onclick="filterTechSkills(&#39;dados&#39;, this)" aria-pressed="false" class="tech-chip px-3 py-1.5 rounded-full bg-tech-surface-card border border-tech-border text-tech-text-muted font-mono text-mono-sm hover:border-tech-primary transition-colors duration-150">Dados &amp; BI</button>
+        <button type="button" onclick="filterTechSkills(&#39;lean&#39;, this)" aria-pressed="false" class="tech-chip px-3 py-1.5 rounded-full bg-tech-surface-card border border-tech-border text-tech-text-muted font-mono text-mono-sm hover:border-tech-primary transition-colors duration-150">Lean &amp; PCP</button>
+        <button type="button" onclick="filterTechSkills(&#39;lideranca&#39;, this)" aria-pressed="false" class="tech-chip px-3 py-1.5 rounded-full bg-tech-surface-card border border-tech-border text-tech-text-muted font-mono text-mono-sm hover:border-tech-primary transition-colors duration-150">Liderança</button>
+      </div>
+
+      <div class="flex flex-col gap-2.5">
+        <div data-cat="dados" class="tech-skill rounded-lg bg-tech-surface-low border border-tech-border p-3.5 flex flex-col gap-2">
+          <div class="flex items-center justify-between">
+            <span class="flex items-center gap-2 font-body text-body-md text-tech-text font-semibold">
+              <span class="material-symbols-outlined text-[18px] text-tech-primary" aria-hidden="true">monitoring</span>
+              <span>Power BI, Excel Avançado &amp; VBA</span>
+            </span>
+            <span class="font-mono text-mono-sm text-tech-primary tabular-nums">95%</span>
+          </div>
+          <div class="w-full h-1.5 rounded-full bg-tech-surface-elevated overflow-hidden">
+            <div class="h-full rounded-full bg-tech-primary w-[95%]"></div>
+          </div>
+        </div>
+
+        <div data-cat="lean" class="tech-skill rounded-lg bg-tech-surface-low border border-tech-border p-3.5 flex flex-col gap-2">
+          <div class="flex items-center justify-between">
+            <span class="flex items-center gap-2 font-body text-body-md text-tech-text font-semibold">
+              <span class="material-symbols-outlined text-[18px] text-tech-secondary" aria-hidden="true">precision_manufacturing</span>
+              <span>Lean Manufacturing &amp; Six Sigma</span>
+            </span>
+            <span class="font-mono text-mono-sm text-tech-secondary tabular-nums">90%</span>
+          </div>
+          <div class="w-full h-1.5 rounded-full bg-tech-surface-elevated overflow-hidden">
+            <div class="h-full rounded-full bg-tech-secondary w-[90%]"></div>
+          </div>
+        </div>
+
+        <div data-cat="dados" class="tech-skill rounded-lg bg-tech-surface-low border border-tech-border p-3.5 flex flex-col gap-2">
+          <div class="flex items-center justify-between">
+            <span class="flex items-center gap-2 font-body text-body-md text-tech-text font-semibold">
+              <span class="material-symbols-outlined text-[18px] text-tech-primary" aria-hidden="true">terminal</span>
+              <span>SAP Básico &amp; AutoCAD 2D</span>
+            </span>
+            <span class="font-mono text-mono-sm text-tech-primary tabular-nums">80%</span>
+          </div>
+          <div class="w-full h-1.5 rounded-full bg-tech-surface-elevated overflow-hidden">
+            <div class="h-full rounded-full bg-tech-primary w-[80%]"></div>
+          </div>
+        </div>
+
+        <div data-cat="lideranca" class="tech-skill rounded-lg bg-tech-surface-low border border-tech-border p-3.5 flex flex-col gap-2">
+          <div class="flex items-center justify-between">
+            <span class="flex items-center gap-2 font-body text-body-md text-tech-text font-semibold">
+              <span class="material-symbols-outlined text-[18px] text-tech-success" aria-hidden="true">psychology</span>
+              <span>Psicologia, Mentoring &amp; Liderança</span>
+            </span>
+            <span class="font-mono text-mono-sm text-tech-success tabular-nums">92%</span>
+          </div>
+          <div class="w-full h-1.5 rounded-full bg-tech-surface-elevated overflow-hidden">
+            <div class="h-full rounded-full bg-tech-success w-[92%]"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Dock inferior glassmorphic para contato rápido -->
+  <footer class="fixed bottom-0 left-0 right-0 z-30 bg-tech-surface/90 backdrop-blur-md border-t border-tech-border px-4 py-3 flex items-center gap-2.5">
+    <button type="button" onclick="copyTech(&#39;+55 (27) 9 9969 7221&#39;, &#39;Telefone copiado&#39;)" class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2.5 min-h-11 rounded-full bg-tech-surface-card border border-tech-border text-tech-text font-mono text-mono-sm hover:border-tech-primary active:scale-[0.98] transition-transform,colors duration-150">
+      <span class="material-symbols-outlined text-[18px] text-tech-primary" aria-hidden="true">call</span>
+      <span>Telefone</span>
+    </button>
+    <button type="button" onclick="copyTech(&#39;jamillecasagrande@gmail.com&#39;, &#39;E-mail copiado&#39;)" class="flex-1 inline-flex items-center justify-center gap-1.5 px-3 py-2.5 min-h-11 rounded-full bg-tech-primary text-tech-on-primary font-mono text-mono-sm font-bold active:scale-[0.98] transition-transform duration-150">
+      <span class="material-symbols-outlined text-[18px]" aria-hidden="true">mail</span>
+      <span>Copiar e-mail</span>
+    </button>
+  </footer>
+
+  <script>
+    let techTimer;
+    function copyTech(value, msg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(value).catch(() => {});
+      }
+      const toast = document.getElementById('tech-toast');
+      document.getElementById('tech-toast-text').textContent = msg;
+      toast.classList.remove('opacity-0', 'translate-y-2');
+      toast.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(techTimer);
+      techTimer = setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-2');
+        toast.classList.remove('opacity-100', 'translate-y-0');
+      }, 2000);
+    }
+
+    function filterTechSkills(cat, btn) {
+      document.querySelectorAll('.tech-chip').forEach((el) => {
+        el.setAttribute('aria-pressed', 'false');
+        el.classList.remove('bg-tech-primary', 'text-tech-on-primary');
+        el.classList.add('bg-tech-surface-card', 'border', 'border-tech-border', 'text-tech-text-muted');
+      });
+      btn.setAttribute('aria-pressed', 'true');
+      btn.classList.add('bg-tech-primary', 'text-tech-on-primary');
+      btn.classList.remove('bg-tech-surface-card', 'border', 'border-tech-border', 'text-tech-text-muted');
+
+      document.querySelectorAll('.tech-skill').forEach((item) => {
+        const show = cat === 'all' || item.dataset.cat === cat;
+        item.classList.toggle('hidden', !show);
+      });
+    }
+  </script>
+
+
+</body></html>
